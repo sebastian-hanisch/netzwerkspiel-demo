@@ -34,7 +34,7 @@ Alle Zahlen gelten für **n = 14 Betriebe**, über 5 feste Seeds × 40 Netze je 
 
 **Standardeinstellung** (Zufallsnetz, ρ = 0,3, Seed 35): Das Gleichgewicht erreicht nach 25 Schritten der Best-Response-Iteration die Lösung des Gleichungssystems (Abweichung unter $10^{-12}$). Schlüsselspieler ist Knoten 12 (Rückgang der Gesamtaktivität beim Ausfall 2,70); er hat auch den höchsten Grad. Das Gleichgewicht erreicht 59,0 % der Aktivität und 82,4 % der Wohlfahrt des Planers.
 
-**Identität.** Die Zwischenzentralität $x_i c_i / m_{ii}$ ist gleich dem tatsächlichen Rückgang der Gesamtaktivität beim Entfernen (Fehler unter $10^{-10}$; gemessen Größenordnung $10^{-13}$), ungerichtet wie gerichtet. Bei gerichteten Netzen versagt die für ungerichtete Netze richtige Formel $x_i^2/m_{ii}$ (Tabelle 4).
+**Identität.** Die Zwischenzentralität $x_i c_i / m_{ii}$ ist gleich dem tatsächlichen Rückgang der Gesamtaktivität beim Entfernen (Fehler unter $10^{-10}$; gemessen höchstens $3\cdot 10^{-12}$), ungerichtet wie gerichtet. Bei gerichteten Netzen versagt die für ungerichtete Netze richtige Formel $x_i^2/m_{ii}$ (Tabelle 4).
 
 **Tabelle 1: Verfehlt der Schlüsselspieler?** Anteil der Netze in %, Mittel über die Seeds. *Bonacich*: der größte Wert im Gleichgewicht (auch der beste Förderknoten) ist nicht der Schlüsselspieler. *Grad blind*: der erste Knoten mit Höchstgrad. *Grad gleichstandsfest*: kein Knoten mit Höchstgrad ist der Schlüsselspieler. *Gleichstand*: Anteil der Netze mit mehreren Knoten im Höchstgrad. *Streuung*: Median von 1 − min/max des Werts beim Entfernen unter den Gleichgradigen.
 
@@ -53,7 +53,7 @@ Alle Zahlen gelten für **n = 14 Betriebe**, über 5 feste Seeds × 40 Netze je 
 | Kleinwelt-Netz | 0,80 | 8,0 % | 41,5 % | 0,0 % | 59,5 % | 9,9 % |
 | Kleinwelt-Netz | 0,95 | 12,0 % | 41,5 % | 0,0 % | 59,5 % | 7,8 % |
 
-Die Verfehlung wächst mit der Kopplung (bei ρ → 1 dominiert der Eigenvektor, nicht mehr die Summe). Im Kleinwelt-Netz ist „gleichstandsfest 0,0 %“ nur die großzügige Lesart: In 59,5 % der Netze teilen sich mehrere Knoten den Höchstgrad, und der Grad sagt nicht, welcher von ihnen der wichtige ist.
+Die Verfehlung steigt mit der Kopplung weitgehend, aber nicht durchgehend (im Kleinwelt-Netz bleibt sie gleichstandsfest bei 0,0 %); vermutlich dominiert bei ρ → 1 der Eigenvektor statt der Summe (nicht gemessen). Im Kleinwelt-Netz ist „gleichstandsfest 0,0 %“ nur die großzügige Lesart: In 59,5 % der Netze teilen sich mehrere Knoten den Höchstgrad, und der Grad sagt nicht, welcher von ihnen der wichtige ist.
 
 **Tabelle 2: Gleichgewicht gegen Planer** (Zufallsnetz, ρ < 0,5). Verhältnis Nash/Planer in der Gesamtaktivität (Median und Bereich über alle 200 Netze) und in der Wohlfahrt; daneben die Werte eines regulären Netzes, $(1-2\rho)/(1-\rho)$ und $(1-2\rho)/(1-\rho)^2$.
 
@@ -80,7 +80,7 @@ In allen Zellen und allen drei Netzarten liegt das Minimum über dem Wert des re
 | 10000,00 | 0,9714 | 0,9998 | 54,3 % | 92,1 % |
 | 1000000,00 | 0,9673 | 1,0000 | 55,4 % | 91,6 % |
 
-Bei kleinem Budget gilt $s \propto M^2\mathbf 1$ (Kosinus 1,0000), bei großem zeigt $s$ in Richtung des Perron-Eigenvektors: die Förderung wandert von lokalen Nachbarschaften zur globalen Struktur. **Das ist ein Effekt schwacher bis mittlerer Kopplung:** bei ρ = 0,9 sind beide Richtungen bei jedem Budget gleich (Kosinus 1,0000 im Median, Minimum über alle Netze mindestens 0,996), weil $M^2\mathbf 1$ dann schon fast der Perron-Eigenvektor ist. Und weil die Kosten quadratisch sind, ist **Verteilen billiger als Konzentrieren**: „gleich verteilt“ erreicht bei ρ = 0,3 bis zu 98,0 % des optimalen Gewinns, „alles auf einen Knoten“ nur 35,8 bis 55,4 %. Bei ρ = 0,9 fällt der Anteil der Einzelknoten-Förderung von 43,4 % auf 20,4 %.
+Bei kleinem Budget gilt $s \propto M^2\mathbf 1$ (Kosinus 1,0000), bei großem zeigt $s$ in Richtung des Perron-Eigenvektors: die Förderung wandert von lokalen Nachbarschaften zur globalen Struktur. **Das ist ein Effekt schwacher bis mittlerer Kopplung:** bei ρ = 0,9 sind beide Richtungen bei jedem Budget gleich (Kosinus 1,0000 im Median, Minimum über alle Netze mindestens 0,996), weil $M^2\mathbf 1$ dann schon fast der Perron-Eigenvektor ist. Und weil die Kosten quadratisch sind, ist bei diesem Kostenmaß (eine Setzung) **Verteilen billiger als Konzentrieren**: „gleich verteilt“ erreicht bei ρ = 0,3 im Median 91,6 bis 98,0 % des optimalen Gewinns, „alles auf einen Knoten“ im Median 35,8 bis 55,4 %. Bei ρ = 0,9 fällt der Anteil der Einzelknoten-Förderung von 43,4 % auf 20,4 %.
 
 **Tabelle 4: Produktionsnetz (gerichtet).** *Wirkung ≠ Abhängigkeit*: der Lieferant mit der größten Wirkung auf das Netz (Spaltensumme) ist nicht der Betrieb, der am stärksten vom Netz abhängt (Zeilensumme). *Falsche Formel*: die symmetrische Formel $x_i^2/m_{ii}$ verfehlt den Schlüsselspieler; die Formel mit der Spaltensumme verfehlt ihn nie.
 
@@ -112,7 +112,7 @@ Bei kleinem Budget gilt $s \propto M^2\mathbf 1$ (Kosinus 1,0000), bei großem z
 - **Randfälle:** n = 1, n = 2, leeres Netz, nicht umkehrbare Fälle (Lieferkette ohne Zyklus), Gleichstände, Grenzen inklusive (ρ = 0,5).
 - **Verdikte** als reine Funktionen an handgesetzten Werten (`tests/test_verdicts.py`); **Presets, Layout, AppTest-Rauchtest** (jeder Button, jeder Regler an Minimum und Maximum), **Footer**, **Laufzeit-Importe**.
 - **Behauptungen:** `tests/test_claims.py` rechnet jede Zahl dieser Datei nach.
-- **Umfang:** 91 Tests, rund eine Minute (AppTest und Orakel mit scipy/networkx); `tools/readme_rows.py` ist kein Test, sondern erzeugt die Tabellen, die `test_claims.py` prüft.
+- **Umfang:** 91 Tests, Laufzeit in der letzten Messung 2 Minuten 49 Sekunden bei ausgelastetem Rechner, abhängig von der Last (AppTest und Orakel mit scipy/networkx); `tools/readme_rows.py` ist kein Test, sondern erzeugt die Tabellen, die `test_claims.py` prüft.
 - **Nicht gelaufen:** Mutationstests (seit 2026-10-28 nicht mehr Teil des Ablaufs); die Aussagenprüfung durch unabhängige Prüfer steht noch aus.
 
 ## Dateistruktur

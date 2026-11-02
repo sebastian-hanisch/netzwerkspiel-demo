@@ -44,8 +44,8 @@ PRESETS = {
 }
 PRESET_HELP = {
     "Standardfall (Voreinstellung)": "Zufallsnetz mit 14 Betrieben und mittlerer Kopplung (ρ = 0,3): Das Gleichgewicht lässt sich noch mit dem Optimum für das Ganze vergleichen.",
-    "Schwache Kopplung (ρ = 0,2)": "Die Betriebe beeinflussen sich wenig: Das Gleichgewicht liegt nah am Optimum für das Ganze, Grad und Wichtigkeit stimmen oft überein.",
+    "Schwache Kopplung (ρ = 0,2)": "Die Betriebe beeinflussen sich wenig: Das Gleichgewicht erreicht im Median 94,5 % der Wohlfahrt (77,7 % der Aktivität) des Planers, Grad und Wichtigkeit stimmen oft überein.",
     "Starke Kopplung (ρ = 0,9)": "Sehr starke Verflechtung: Das Gleichgewicht existiert noch, ein Optimum für das Ganze aber nicht mehr (Aktion ohne Obergrenze).",
     "Skalenfreies Netz mit Hubs": "Wenige Betriebe mit sehr vielen Verbindungen: Hier ist der Grad ein guter Hinweis, aber nicht immer der entscheidende.",
-    "Kleinwelt, viele Gleichgradige": "Fast alle Betriebe haben denselben Grad: Der Grad kann sie nicht unterscheiden, das Netz entscheidet.",
+    "Kleinwelt, viele Gleichgradige": "Etwa die Hälfte der Betriebe hat denselben Grad; in 59,5 % der Netze teilen sich mehrere Knoten den Höchstgrad, der Grad unterscheidet sie dann nicht.",
 }

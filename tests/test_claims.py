@@ -107,7 +107,7 @@ def test_budget_claims_of_the_readme():
     assert all(round(r["cos_local"], 4) == 1.0 and round(r["cos_perron"], 4) == 1.0 for r in rows9)
     assert min(min(r["cos_local_min"], r["cos_perron_min"]) for r in rows9) >= 0.996
     assert f"{100 * rows9[0]['single']:.1f}" == "43.4" and f"{100 * rows9[-1]['single']:.1f}" == "20.4"
-    for part in ("bis zu 98,0 %", "35,8 bis 55,4 %", "von 43,4 % auf 20,4 %", "mindestens 0,996"):
+    for part in ("91,6 bis 98,0 %", "35,8 bis 55,4 %", "von 43,4 % auf 20,4 %", "mindestens 0,996"):
         assert part in README, part
 
 

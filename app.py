@@ -92,7 +92,7 @@ with st.container(key="kopf"):
 st.markdown(
     """
 Betriebe in einem Netz profitieren davon, wenn ihre **Nachbarn mehr tun** (strategische Komplemente): Jeder wählt seinen Aufwand, das **Gleichgewicht** ergibt sich aus einer linearen Gleichung. Daraus folgen drei Fragen:
-**Wen fördert man** (der beste Förderknoten ist ein anderer als der, dessen Ausfall am meisten kostet), **wen darf man nicht verlieren** (Schlüsselspieler) und **wie viel verschenkt das Gleichgewicht**
+**Wen fördert man** (Fördern und Entfernen sind verschiedene Fragen; meist führen sie auf denselben Betrieb, in 0,5 bis 12 % der Netze nicht), **wen darf man nicht verlieren** (Schlüsselspieler) und **wie viel verschenkt das Gleichgewicht**
 gegenüber einem Planer, der die Wirkung auf alle Nachbarn mitrechnet? Erstes Stück der Reihe **Spiele auf Netzen**; die Netze sind synthetisch, es gibt keine Daten echter Betriebe.
 
 Weiter unten: vier Abschnitte **🔬 Experiment**, **🚧 Wo die Annahmen enden** und der Expander **📐 Mathematische Formulierung**.
