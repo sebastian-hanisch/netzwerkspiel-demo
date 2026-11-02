@@ -1,7 +1,6 @@
 # Netzwerkspiel: wen fördern, wer fehlt? – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-netzwerkspiel-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-netzwerkspiel-demo.streamlit.app/)**
 
 Erstes Stück der Reihe **Spiele auf Netzen** in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (geplante Folge: öffentliche Güter, Zahlungsketten, Netzbildung). Anders als die Fall-Demos zeigt sie **ein** Verfahren an einem wachsenden Beispiel: das **linear-quadratische Netzwerkspiel** nach Ballester, Calvó-Armengol und Zenou. Vehikel: ein synthetisches Netz von Betrieben (Subunternehmer, Spediteure), die einen Aufwand (etwa für Termintreue) wählen und davon profitieren, wenn ihre Nachbarn mehr tun. Es gibt keine Daten echter Betriebe.
 
@@ -165,4 +164,4 @@ Gebaut mit Streamlit, Plotly und NumPy.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Spiele auf Netzen: vom Netzspiel zur Netzbildung](https://sebastianhanisch.net/konzepte-spiele-auf-netzen.html).
