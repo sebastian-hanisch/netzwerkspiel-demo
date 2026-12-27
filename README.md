@@ -98,7 +98,7 @@ Bei kleinem Budget gilt $s \propto M^2\mathbf 1$ (Kosinus 1,0000), bei großem z
 
 - **Nur Komplemente.** Bei Substituten (Nachbarn senken den Grenznutzen) gilt die Bedingung am kleinsten Eigenwert (Bramoullé, Kranton, D'Amours 2014), und die lineare Lösung wird oft negativ, sodass Randlösungen nötig sind: Anteil der Zufallsnetze mit mindestens einer negativen Aktion bei |δ·λ_min| = 0,2 / 0,5 / 0,8 / 0,95 sind 0,0 / 6,0 / 69,5 / 97,0 % (skalenfrei 0,0 / 47,5 / 97,0 / 100,0 %, Kleinwelt 0,0 / 0,0 / 39,0 / 87,5 %); das gehört in Stück 4.
 - **Keine Obergrenze der Aktion:** Deshalb hat der Planer ab ρ ≥ 0,5 kein Optimum. Mit Obergrenze wäre er wohldefiniert, die Formeln dieses Stücks gälten dann nicht.
-- **Alle Betriebe gleich, Nutzen linear-quadratisch, Netz bekannt und fest.** Andere Nutzenformen ändern die Rangfolge; wer sich neu verbindet, ändert das Spiel (Stück 5).
+- **Alle Betriebe gleich, Nutzen linear-quadratisch, Netz bekannt und fest.** Andere Nutzenformen ändern die Rangfolge; wer sich neu verbindet, ändert das Spiel (Stück 4).
 - **Synthetische Netze mit festen Parametern.** Die Quoten gelten für diese Netzarten bei n = 14 (Gerichtetes auch n = 40) und diesen ρ, nicht für echte Betriebe. Die Höhe der Quoten hängt am Generator.
 - **Messbefunde, keine Sätze:** das Minimum des Verhältnisses Nash/Planer liegt über dem regulären Netz; die Richtung der besten Förderung ist eine Eigenherleitung, die zur Aussage von Galeotti, Golub und Goyal (2020) passt, aber nicht gegen deren Beweise geprüft ist. Alle Literaturangaben beruhen auf Titel und Abstract, nicht auf Volltexten.
 - **Der Grad ist kein schlechter Hinweis,** nur ein unvollständiger: gleichstandsfest verfehlt er bis zu 10 % der Netze, blind genommen bis zu 41,5 %; welche der beiden Zahlen „die“ Quote ist, hängt davon ab, wie man mit Gleichständen umgeht.
@@ -136,7 +136,7 @@ Bei kleinem Budget gilt $s \propto M^2\mathbf 1$ (Kosinus 1,0000), bei großem z
 
 ## Bewusst nicht umgesetzt
 
-- **Substitute und Randlösungen** (Stück 4: öffentliche Güter), **Netzbildung** (Stück 5), **Zahlungsketten** (Stück 6).
+- **Substitute und Randlösungen** (Stück 2: öffentliche Güter), **Zahlungsketten** (Stück 3), **Netzbildung** (Stück 4).
 - **Preise statt Zuschuss** (Candogan, Bimpikis, Ozdaglar 2012: Preisabschlag proportional zur Bonacich-Zentralität): ein möglicher eigener Baustein.
 - **Schätzen von Nachbarschaftswirkungen aus Daten** (Reflection-Problem), Spiele mit unvollständiger Information, Dynamik und Lernen in Netzspielen.
 - **PDF-Export** der Ergebnisse.

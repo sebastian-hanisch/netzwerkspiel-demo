@@ -1,7 +1,7 @@
 """Netzwerkspiel: wen fördern, wer fehlt? - interaktive Konzept-Demo
 Sebastian Hanisch - Operations Research und Machine Learning
 
-Stück 3 der Reihe „Spiele auf Netzen“: Betriebe in einem Netz profitieren davon, wenn ihre Nachbarn mehr tun (strategische Komplemente).
+Erstes Stück der Reihe „Spiele auf Netzen“: Betriebe in einem Netz profitieren davon, wenn ihre Nachbarn mehr tun (strategische Komplemente).
 Linear-quadratisches Spiel nach Ballester, Calvó-Armengol und Zenou: Gleichgewicht, Schlüsselspieler, Förderung mit Budget, Vergleich mit dem Planer.
 
 Lauffähig mit: streamlit run app.py
@@ -245,11 +245,11 @@ st.markdown(
     """
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
-| **Nur Komplemente** (Nachbarn erhöhen den Grenznutzen) | Bei Substituten (Nachbarn senken ihn) gilt die Bedingung am **kleinsten** Eigenwert, und die lineare Lösung wird oft negativ (Aktion ≥ 0 verletzt): dort braucht man Randlösungen. | Stück 4 (öffentliche Güter, Ersatzgut) |
+| **Nur Komplemente** (Nachbarn erhöhen den Grenznutzen) | Bei Substituten (Nachbarn senken ihn) gilt die Bedingung am **kleinsten** Eigenwert, und die lineare Lösung wird oft negativ (Aktion ≥ 0 verletzt): dort braucht man Randlösungen. | Stück 2 (öffentliche Güter, Ersatzgut) |
 | **Keine Obergrenze der Aktion** | Ab ρ ≥ 0,5 hat der Planer kein Optimum; das Gleichgewicht existiert bis ρ < 1. Mit Obergrenze wäre auch der Planer wohldefiniert. | – |
 | **Nutzen linear-quadratisch, alle gleich** | Andere Nutzenformen und verschieden starke Betriebe ändern die Rangfolge; die Formeln gelten nur für dieses Spiel. | – |
 | **Bekanntes Netz, vollständige Information** | Wer das Netz nicht kennt, spielt ein Spiel mit unvollständiger Information. | – |
-| **Verbindungen fest** | Wer sich neu verbindet, ändert das Spiel: Das Netz entsteht hier nicht. | Stück 5 (Netzbildung) |
+| **Verbindungen fest** | Wer sich neu verbindet, ändert das Spiel: Das Netz entsteht hier nicht. | Stück 4 (Netzbildung) |
 | **Synthetische Netze, keine Daten** | Die Quoten gelten für diese Netzarten bei n und ρ der Regler, nicht für echte Betriebe. Nachbarschaftswirkungen aus Daten zu schätzen ist ein eigenes Problem (Reflection-Problem). | – |
 """
 )
